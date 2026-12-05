@@ -23,6 +23,5 @@
 <p align="center">
 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⸝⸝ㅤㅤ[ata](https://vitabrevisarlonga.atabook.org/) ㅤㅤ⸝⸝ 
 
 <img src="https://64.media.tumblr.com/d5034c241ff724bf6c2a59088ffbd02a/79bf1b77b707a0cc-f4/s2048x3072/4ae3bc58ca2f9b5311a3e21d826cc5acdacae20f.pnj" alt="alt text" width="XXX">
