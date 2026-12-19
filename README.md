@@ -34,7 +34,7 @@
 <br>
 
 <div align="center">
-  <img src="https://64.media.tumblr.com/7c404097b1814732952ee755d9366ea0/a926ae5b8afe2b84-c9/s1280x1920/4eef59f6902b3949c1f7345ce260b6eb993c8006.gifv" width="250" align="right">
+  <img src="https://64.media.tumblr.com/7c404097b1814732952ee755d9366ea0/a926ae5b8afe2b84-c9/s1280x1920/4eef59f6902b3949c1f7345ce260b6eb993c8006.gifv" width="150" align="right">
 
   <p align="center">
     <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=18&duration=1&pause=999999&color=cc8c5e&center=true&vCenter=true&width=600&height=28&lines=I+have+just+read+what+Saint-Exup%C3%A9ry+said+about+love%2C">
